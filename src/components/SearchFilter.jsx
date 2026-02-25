@@ -4,7 +4,7 @@ import { Search, ChevronDown } from 'lucide-react';
 const SearchFilter = ({ searchQuery, setSearchQuery, region, setRegion }) => {
   const [isOpen, setIsOpen] = useState(false);
   const dropdownRef = useRef(null);
-  const regions = ['Africa', 'America', 'Asia', 'Europe', 'Oceania'];
+  const regions = ['Africa', 'Americas', 'Asia', 'Europe', 'Oceania'];
 
   // Close dropdown when clicking outside
   useEffect(() => {

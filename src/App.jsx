@@ -33,7 +33,7 @@ const App = () => {
 
   return (
     <BrowserRouter>
-      <div className="min-h-screen transition-colors duration-300 bg-[linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.8)),url('/world-wall-map.jpg')] bg-[length:300%_auto] md:bg-[length:150%_auto] lg:bg-[length:120%_auto] animate-[pan-map_70s_ease-in-out_infinite] bg-fixed md:pt-10">
+      <div className="min-h-screen transition-colors duration-300  dark:bg-[linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.8)),url('/world-wall-map.jpg')] bg-[length:300%_auto] md:bg-[length:150%_auto] lg:bg-[length:120%_auto] animate-[pan-map_70s_ease-in-out_infinite] bg-fixed md:pt-10">
         <Header isDarkMode={isDarkMode} toggleDarkMode={toggleDarkMode} />
         
         <Routes>

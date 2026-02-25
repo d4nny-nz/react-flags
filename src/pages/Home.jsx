@@ -42,7 +42,9 @@ const Home = ({ isDarkMode }) => {
     }
 
     if (region) {
-      result = result.filter((country) => country.region === region);
+      // The REST Countries API uses 'Americas' but our dropdown maps to 'America'.
+      const targetRegion = region === 'America' ? 'Americas' : region;
+      result = result.filter((country) => country.region === targetRegion);
     }
 
     setFilteredCountries(result);
