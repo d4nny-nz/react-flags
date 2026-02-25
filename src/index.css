@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-elements-color: var(--sys-elements);
+  --color-bg-color: var(--sys-bg);
+  --color-text-color: var(--sys-text);
+  --color-input-color: var(--sys-input);
+}
+
+@layer base {
+  :root {
+    --sys-elements: hsl(0, 0%, 100%);
+    --sys-bg: hsl(0, 0%, 98%);
+    --sys-text: hsl(200, 15%, 8%);
+    --sys-input: hsl(0, 0%, 52%);
+  }
+
+  .dark {
+    --sys-elements: hsl(209, 23%, 22%);
+    --sys-bg: hsl(207, 26%, 17%);
+    --sys-text: hsl(0, 0%, 100%);
+    --sys-input: hsl(0, 0%, 100%);
+  }
+
+  body {
+    background-color: var(--sys-bg);
+    color: var(--sys-text);
+    font-family: 'Nunito Sans', sans-serif;
+  }
+}
+
+@keyframes shine {
+  from {
+    background-position: 200% center;
+  }
+  to {
+    background-position: -200% center;
+  }
+}
+
+@keyframes pan-map {
+  0% {
+    background-position: 0% 0%;
+  }
+  25% {
+    background-position: 100% 25%;
+  }
+  50% {
+    background-position: 80% 100%;
+  }
+  75% {
+    background-position: 10% 80%;
+  }
+  100% {
+    background-position: 0% 0%;
+  }
+}
+
+@layer components {
+  .country-card {
+    @apply relative block h-full rounded-2xl overflow-hidden cursor-pointer transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_40px_-15px_rgba(0,0,0,0.3)] dark:hover:shadow-[0_20px_40px_-15px_rgba(255,255,255,0.1)] bg-elements-color/90 dark:bg-elements-color/80 backdrop-blur-md border border-white/20 dark:border-white/10 before:absolute before:inset-0 before:bg-gradient-to-br before:from-white/40 before:to-transparent before:opacity-0 hover:before:opacity-100 before:transition-opacity before:duration-500 z-0;
+  }
+}
