@@ -18,7 +18,7 @@ const SearchFilter = ({ searchQuery, setSearchQuery, region, setRegion }) => {
   }, []);
 
   return (
-    <div className="flex flex-col md:flex-row justify-between gap-10 md:gap-4 my-8 md:my-10 max-w-250 mx-auto text-sm md:text-base mt-40">
+    <div className="flex flex-col md:flex-row justify-between gap-10 md:gap-4 my-8 md:my-10 max-w-250 mx-auto text-sm md:text-base mt-10 md:mt-20">
       {/* Search Bar */}
       <div className="relative w-full md:max-w-md shadow-sm">
         <div className="absolute inset-y-0 left-6 flex items-center pointer-events-none">
